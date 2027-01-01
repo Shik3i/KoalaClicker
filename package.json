@@ -16,7 +16,7 @@
                 },
     "devDependencies":  {
                             "addons-linter":  "10.10.0",
-                            "archiver":  "^7.0.1",
+                            "archiver":  "^8.0.0",
                             "prettier":  "3.9.6",
                             "puppeteer-core":  "25.19.0",
                             "yauzl":  "3.4.0"
